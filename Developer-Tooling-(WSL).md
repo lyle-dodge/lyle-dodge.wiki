@@ -7,6 +7,11 @@ Tooling Home Pages
 Tooling Bash Scripts
 
 ```bash
+# Update Ubuntu
+sudo apt update -y && sudo apt upgrade -y && sudo apt dist-upgrade -y && sudo apt autoremove -y && sudo apt auto-clean -y
+```
+
+```bash
 # Azure CLI + AZD
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 curl -fsSL https://aka.ms/install-azd.sh | bash

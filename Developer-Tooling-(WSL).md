@@ -1,9 +1,8 @@
-# clean install developer tools on a fresh wsl instance
-# usage: curl -fsSL https://raw.githubusercontent.com/lyledodgegh/lyledodgegh/refs/heads/main/helper-scripts/wsl-install-devtools.sh | bash
+Install Links
 
-# update everything first
-sudo apt update -y && sudo apt upgrade -y && sudo apt dist-upgrade -y && sudo apt autoremove -y && sudo apt auto-clean -y
+todo - clean all this up, add as ```bash copy
 
+- brew
 # brew
 # /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 # the post install

@@ -1,34 +1,14 @@
-Install Links
+Installer sites
 
-todo - clean all this up, add as ```bash copy
+- [Homebrew](https://brew.sh/)
+- [Node.js](https://nodejs.org/en/download)
 
-- brew
-# brew
-# /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-# the post install
-# echo >> /home/ubuntu/.bashrc
-# echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"' >> /home/ubuntu/.bashrc
-# eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
-# sudo apt-get install build-essential gcc
+Installer bash
 
-# ms OpenJDK 25
-ubuntu_release=`lsb_release -rs`
-wget https://packages.microsoft.com/config/ubuntu/${ubuntu_release}/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
-sudo dpkg -i packages-microsoft-prod.deb
-rm packages-microsoft-prod.deb
-sudo apt-get install apt-transport-https -y
-sudo apt-get update -y
-sudo apt-get install  -y
-
-# node
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
-\. "$HOME/.nvm/nvm.sh"
-nvm install 24
-node -v # Should print "v24.12.0".
-npm -v # Should print "11.6.2".
-
-# az cli
+```bash
+# Azure CLI
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+```
 
 # azd cli + extensions
 curl -fsSL https://aka.ms/install-azd.sh | bash

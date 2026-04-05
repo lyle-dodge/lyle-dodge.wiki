@@ -1,0 +1,3 @@
+- AI
+  - Microsoft
+    - [John Savill - CTO at Microsoft](https://savill.ai/)

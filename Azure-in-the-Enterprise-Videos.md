@@ -1,8 +1,4 @@
-# Intro
-
 Below you'll find articles and [videos](http://youtube.com/c/azureintheenterprise) from my Azure in the Enterprise YouTube channel which focuses on running Azure in the context of a large enterprise.
-
-## Azure in the Enterprise Videos
 
 - 2022.10.04 - [What is Pilot in a Box from the github.com/kubernetes101 team?](https://www.youtube.com/watch?v=zrn0UusPLNo)
 - 2020.10.23 - [Azure Kubernetes Service, Azure Red Hat OpenShift, OpenShift Container Platform - Purchasing Models](https://youtu.be/2KJdA9Su82c)

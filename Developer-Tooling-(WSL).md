@@ -3,6 +3,7 @@ Tooling Home Pages
 - [Homebrew](https://brew.sh/)
 - [Node.js](https://nodejs.org/en/download)
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/)
+- [lazyazure](https://github.com/matsest/lazyazure)
 
 Tooling Bash Scripts
 

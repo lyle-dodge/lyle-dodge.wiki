@@ -46,9 +46,9 @@ npm install -g npm@latest
 
 ```bash
 # Golang
-wget https://dl.google.com/go/go1.26.1.linux-amd64.tar.gz -O go1.26.1.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.1.linux-amd64.tar.gz
+wget https://dl.google.com/go/go1.26.2.linux-amd64.tar.gz -O go1.26.2.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.2.linux-amd64.tar.gz
 export PATH=$PATH:/usr/local/go/bin
 go version
-rm go1.26.1.linux-amd64.tar.gz
+rm go1.26.2.linux-amd64.tar.gz
 ```

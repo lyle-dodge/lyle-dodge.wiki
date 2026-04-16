@@ -1,9 +1,6 @@
 Tooling Home Pages
 
-- [Homebrew](https://brew.sh/)
-- [Node.js](https://nodejs.org/en/download)
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/)
-- [lazyazure](https://github.com/matsest/lazyazure)
 
 Tooling Bash Scripts
 
@@ -11,6 +8,27 @@ Tooling Bash Scripts
 # Update Ubuntu
 sudo apt update -y && sudo apt upgrade -y && sudo apt dist-upgrade -y && sudo apt autoremove -y && sudo apt auto-clean -y
 ```
+
+```bash
+# Homebrew - don't forget commands at end to run
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+```bash
+# Node.js
+# Download and install nvm:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.4/install.sh | bash
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+# Download and install Node.js:
+nvm install 25
+# Verify the Node.js version:
+node -v # Should print "v25.9.0".
+# Verify npm version:
+npm -v # Should print "11.12.1".
+```
+
+
 
 ```bash
 # Azure CLI + AZD
@@ -51,4 +69,21 @@ sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.2.linux-amd64.ta
 export PATH=$PATH:/usr/local/go/bin
 go version
 rm go1.26.2.linux-amd64.tar.gz
+```
+
+```bash
+# Kubectx
+sudo apt-get install kubectx
+```
+
+```bash
+# k9s
+wget https://github.com/derailed/k9s/releases/latest/download/k9s_linux_amd64.deb
+sudo apt install ./k9s_linux_amd64.deb
+rm ./k9s_linux_amd64.deb
+```
+
+```bash
+# lazyazure
+brew install matsest/tap/lazyazure
 ```

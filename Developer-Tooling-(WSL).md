@@ -31,9 +31,10 @@ npm -v # Should print "11.12.1".
 
 
 ```bash
-# Azure CLI + AZD
+# Azure CLI + AZD + Aspire
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 curl -fsSL https://aka.ms/install-azd.sh | bash
+curl -sSL https://aspire.dev/install.sh | bash
 ```
 
 ```bash

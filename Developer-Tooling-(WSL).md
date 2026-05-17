@@ -88,3 +88,7 @@ rm ./k9s_linux_amd64.deb
 # lazyazure
 brew install matsest/tap/lazyazure
 ```
+
+```tilt
+curl -fsSL https://raw.githubusercontent.com/tilt-dev/tilt/master/scripts/install.sh | bash
+```

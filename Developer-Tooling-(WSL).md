@@ -1,5 +1,7 @@
 Tooling Home Pages
 
+- [Visual Studio Code](https://code.visualstudio.com/download)
+- [GitHub Copilot App](https://github.com/github/app)
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/)
 
 Tooling Bash Scripts

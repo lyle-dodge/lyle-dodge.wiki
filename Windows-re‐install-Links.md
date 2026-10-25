@@ -25,3 +25,4 @@
 - [powertoys](https://docs.microsoft.com/en-us/windows/powertoys/install)
 - [steam](https://store.steampowered.com/about/)
 - [epic games](https://www.epicgames.com/store/en-US/download)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)

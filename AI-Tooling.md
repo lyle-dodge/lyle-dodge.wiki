@@ -1,10 +1,10 @@
 working notes for ai assisted tools
 
-## Anthropic / Claude
+## Anthropic
 
 - [Claude Plugins](https://claude.com/plugins)
 
-### Claude Code
+### Claude Code Plugins
 
 ``` bash
 claude plugin install frontend-design@claude-plugins-official
@@ -23,5 +23,10 @@ claude plugin install claude-code-setup@claude-plugins-official
 claude plugin install serena@claude-plugins-official
 ```
 
-## GitHub Copilot
+## GitHub
 
+- [Agentic Workflows](https://github.com/github/gh-aw/)
+
+## Random
+
+- [OpenUI](https://www.openui.com/)

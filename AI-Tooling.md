@@ -23,9 +23,10 @@ claude plugin install claude-code-setup@claude-plugins-official
 claude plugin install serena@claude-plugins-official
 ```
 
-## GitHub
+## GitHub / Microsoft
 
 - [Agentic Workflows](https://github.com/github/gh-aw/)
+- [Vally - Eval Platform](https://microsoft.github.io/vally/)
 
 ## Random
 

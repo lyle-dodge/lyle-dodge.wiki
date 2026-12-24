@@ -10,3 +10,8 @@ pipx install amd-debug-tools
 amd-ttm --set 56
 sudo reboot
 ```
+
+https://rocm.docs.amd.com/en/docs-10.0.0/install/rocm-runfile-installer.html
+
+# Add your user to the required GPU hardware access groups
+sudo usermod -aG render,video $USER
